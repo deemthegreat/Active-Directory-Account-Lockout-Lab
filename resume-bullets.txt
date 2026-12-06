@@ -1,0 +1,5 @@
+- Managed a complete simulated Tier 1 ITSM incident in GLPI, from categorization and assignment through technician follow-ups, requester approval and ticket closure.
+- Diagnosed a Windows domain authentication failure using PowerShell and Active Directory Users and Computers, differentiating incorrect credentials from account lockout, disablement and password expiration.
+- Performed an authorized GUI-based Active Directory password reset on Windows Server 2025, enforced a mandatory password change, and verified successful Windows 11 sign-in.
+- Confirmed restored Finance SMB drive and document read access while preserving Domain Users and GG-Finance memberships and existing departmental permissions.
+- Documented before-and-after account state, including reduction of the observed bad-password count from 1 to 0, without storing credentials in the ticket.
